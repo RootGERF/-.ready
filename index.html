@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ФизМатКласс — Александр Вячеславович | Математика, физика, информатика, русский язык</title>
+    <meta name="description" content="Персональная подготовка школьников 5–11 классов к ОГЭ, ЕГЭ и олимпиадам в Ростове-на-Дону. Математика, физика, информатика и русский язык. 1200–1500 ₽ за занятие любой длительности.">
+    <meta name="keywords" content="репетитор математика Ростов-на-Дону, репетитор физика, репетитор информатика, репетитор русский язык, подготовка к ЕГЭ, ОГЭ, ФизМатКласс, Александр Вячеславович">
+
+    <!-- Open Graph теги для красивого предпросмотра в мессенджерах -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ФизМатКласс — Александр Вячеславович">
+    <meta property="og:description" content="Подготовка по математике, физике, информатике и русскому языку (5–11 классы) в Ростове-на-Дону. Персональная траектория с наставниками. 1200–1500 ₽ за занятие любой длительности.">
+    <meta property="og:locale" content="ru_RU">
+
+    <!-- SVG-фавиконка -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ef4444'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='monospace' font-weight='bold' font-size='28'%3E%D0%A4%D0%9C%3C/text%3E%3C/svg%3E">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-box">ФМ</span>
+                <span class="logo-text">ФизМат<span>Класс</span></span>
+            </a>
+            <nav class="nav" id="nav-menu">
+                <a href="#about">О формате</a>
+                <a href="#subjects">Предметы</a>
+                <a href="#calculator">Стоимость</a>
+                <a href="#faq">Вопросы</a>
+                <a href="#contact" class="btn-nav">Записаться</a>
+            </nav>
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="badge">
+                    <span class="pulse-dot"></span>
+                    5–11 классы • ОГЭ • ЕГЭ • Олимпиады
+                </div>
+                <h1>Программа <span class="text-gradient">«ФизМатКласс»</span> — подготовка на максимальный балл</h1>
+                <p>Меня зовут <strong>Александр Вячеславович</strong>, мне 30 лет. Я помогаю школьникам 5–11 классов превратить сложные формулы физики, задачи математики, код на Python и правила русского языка в понятную систему, которая приносит высокий результат.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Записаться на занятие →</a>
+                    <a href="#calculator" class="btn btn-glass">Рассчитать стоимость</a>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-item"><strong>1 200 – 1 500 ₽</strong> занятие любой длительности</div>
+                    <div class="trust-divider"></div>
+                    <div class="trust-item"><strong>Персональный</strong> формат с наставниками</div>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="code-card">
+                    <div class="code-header">
+                        <div class="dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="file-name">fizmat_klass.py</span>
+                    </div>
+                    <pre class="code-body"><code><span class="c-kw">class</span> <span class="c-class">FizMatKlass</span>:
+    <span class="c-kw">def</span> <span class="c-func">__init__</span>(self):
+        self.head = <span class="c-str">"Александр Вячеславович"</span>
+        self.age = <span class="c-num">30</span>
+        self.subjects = [<span class="c-str">"Математика"</span>, <span class="c-str">"Физика"</span>, <span class="c-str">"Информатика"</span>, <span class="c-str">"Русский язык"</span>]
+
+    <span class="c-kw">def</span> <span class="c-func">study</span>(self, student):
+        student.personal_track()
+        <span class="c-kw">return</span> <span class="c-str">"Понимание темы с наставником!"</span></code></pre>
+                    <div class="code-footer">
+                        <span>● Будни 14:00–20:00 | Вых 9:00–15:00</span>
+                        <span class="status-ok">✓ Оплата по факту</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок О формате -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-grid reveal">
+                <div class="about-card main-about">
+                    <span class="section-tag">Какой у нас формат</span>
+                    <h2>Персональная траектория и работа с наставниками</h2>
+                    <p>В <strong>ФизМатКлассе</strong> учеников обучают опытные преподаватели и наставники. Подготовка ведётся по <strong>физике, математике, информатике и русскому языку</strong>.</p>
+                    <p>У нас не групповой формат: ученик движется по персональной, разработанной под него траектории и изучает актуальные темы в своём темпе. В кабинете может находиться одновременно несколько учеников — каждый работает по своей программе под руководством наставника.</p>
+                    <p>Оплата производится строго за фактически проведённые занятия. Можно прийти хоть на все 6 часов в рамках рабочего времени центра, если есть силы и желание.</p>
+                </div>
+                <div class="stats-column">
+                    <div class="stat-card">
+                        <div class="stat-value text-gradient">1 200 ₽</div>
+                        <div class="stat-label">5–6 классы: за занятие любой длительности</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value text-gradient">1 500 ₽</div>
+                        <div class="stat-label">7–11 классы: за занятие любой длительности</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value text-gradient">100%</div>
+                        <div class="stat-label">Прорабатываем каждую тему до полного понимания вместе с наставниками</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section><section id="subjects" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Направления «ФизМатКласса»</span>
+                <h2>Что мы изучаем</h2>
+                <p>Индивидуальная работа по четырём ключевым предметам с разбором каждой темы до результата</p>
+            </div>
+
+            <div class="subjects-grid">
+                <div class="subject-card reveal">
+                    <div class="subject-top">
+                        <span class="subject-icon">∑</span>
+                        <span class="subject-badge">5–11 класс</span>
+                    </div>
+                    <h3>Математика</h3>
+                    <p>Алгебра, геометрия и теория вероятностей. Устранение пробелов, подготовка к ВПР, ОГЭ и профильному ЕГЭ.</p>
+                    <ul class="feature-list">
+                        <li>Разбор сложных задач второй части с наставником</li>
+                        <li>Развитие логики и уверенного навыка счёта</li>
+                        <li>Движение в комфортном для ученика темпе</li>
+                    </ul>
+                </div>
+
+                <div class="subject-card reveal">
+                    <div class="subject-top">
+                        <span class="subject-icon">⚛</span>
+                        <span class="subject-badge">7–11 класс</span>
+                    </div>
+                    <h3>Физика</h3>
+                    <p>Механика, МКТ, электродинамика, оптика и квантовая физика. Разбираем законы природы на наглядных примерах.</p>
+                    <ul class="feature-list">
+                        <li>Учимся выводить формулы, а не зубрить сотни страниц</li>
+                        <li>Оформление задач по критериям ФИПИ</li>
+                        <li>Подготовка к ОГЭ, ЕГЭ и техническим олимпиадам</li>
+                    </ul>
+                </div>
+
+                <div class="subject-card reveal">
+                    <div class="subject-top">
+                        <span class="subject-icon">&lt;/&gt;</span>
+                        <span class="subject-badge">7–11 класс</span>
+                    </div>
+                    <h3>Информатика</h3>
+                    <p>Программирование на Python с нуля, алгоритмизация, системы счисления, логика и анализ данных.</p>
+                    <ul class="feature-list">
+                        <li>Обучение чистому и эффективному коду на Python</li>
+                        <li>Решение всех номеров ОГЭ и ЕГЭ (включая 24–27 задания)</li>
+                        <li>Проверка кода и разбор ошибок с преподавателем</li>
+                    </ul>
+                </div>
+
+                <div class="subject-card reveal">
+                    <div class="subject-top">
+                        <span class="subject-icon">Ая</span>
+                        <span class="subject-badge">5–11 класс</span>
+                    </div>
+                    <h3>Русский язык</h3>
+                    <p>Орфография, пунктуация, культура речи, написание изложений и сочинений формата ОГЭ и ЕГЭ.</p>
+                    <ul class="feature-list">
+                        <li>Систематизация правил без скучного зазубривания</li>
+                        <li>Пошаговый разбор структуры и критериев сочинения</li>
+                        <li>Повышение грамотности и подготовка к экзаменам</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Калькулятор стоимости -->
+    <section id="calculator" class="section">
+        <div class="container">
+            <div class="calc-wrapper reveal">
+                <div class="calc-info">
+                    <span class="section-tag">Честная оплата по факту</span>
+                    <h2>Калькулятор расходов на занятия</h2>
+                    <p>Калькулятор просто считает, сколько вы потратите денег за выбранное количество занятий в месяц. Оплата идёт только за фактически проведённые занятия — длительность не ограничена в рамках рабочего времени (можно прийти хоть на 6 часов).</p>
+                    <div class="calc-perks">
+                        <div>🕒 <strong>Будни:</strong> с 14:00 до 20:00</div>
+                        <div>🕒 <strong>Выходные:</strong> с 9:00 до 15:00</div>
+                        <div>✓ <strong>5–6 классы:</strong> 1 200 ₽ за занятие любой длительности</div>
+                        <div>✓ <strong>7–11 классы:</strong> 1 500 ₽ за занятие любой длительности</div>
+                    </div>
+                </div>
+
+                <div class="calc-box">
+                    <div class="calc-group">
+                        <label>Выберите класс ученика:</label>
+                        <div class="radio-tabs" id="grade-tabs">
+                            <button type="button" class="tab-btn" data-price="1200">5–6 классы (1 200 ₽)</button>
+                            <button type="button" class="tab-btn active" data-price="1500">7–11 классы (1 500 ₽)</button>
+                        </div>
+                    </div>
+
+                    <div class="calc-group">
+                        <label>Сколько занятий в месяц планируете: <span id="lessons-count" class="highlight-red">8 занятий</span></label>
+                        <input type="range" id="lessons-slider" class="range-slider" min="1" max="16" step="1" value="8">
+                        <div class="range-labels">
+                            <span>1 занятие</span>
+                            <span>4 (1/нед)</span>
+                            <span>8 (2/нед)</span>
+                            <span>16 занятий</span>
+                        </div>
+                    </div>
+
+                    <div class="calc-result">
+                        <div class="result-row">
+                            <span>Стоимость одного занятия:</span>
+                            <strong id="per-lesson-price">1 500 ₽</strong>
+                        </div>
+                        <div class="result-row total">
+                            <span>Итого расходов за месяц:</span>
+                            <div class="price-block">
+                                <span id="discount-badge" class="discount-badge">Оплата по факту</span>
+                                <strong id="total-price">12 000 ₽</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary btn-full">Записаться на занятие</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Частые вопросы (FAQ) -->
+    <section id="faq" class="section">
+        <div class="container faq-container">
+            <div class="section-header reveal">
+                <span class="section-tag">FAQ</span>
+                <h2>Частые вопросы</h2>
+            </div>
+
+            <div class="faq-item reveal">
+                <button type="button" class="faq-question">
+                    <span>Как проходят занятия в кабинете? Не останется ли ученик без внимания?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>В «ФизМатКлассе» каждого ученика на уроке ведёт преподаватель-наставник: немедленно отвечает на вопросы, подсказывает и помогает в случае затруднений, подбирает следующую задачу — более сложную, если ученик хорошо справляется, или попроще, чтобы закрепить базовый навык.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <button type="button" class="faq-question">
+                    <span>Есть ли онлайн-занятия?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Основной формат — очный, так как живое общение в кабинете и мгновенная обратная связь от наставников дают гораздо более высокий результат, чем дистанционные уроки. Однако в случае болезни или отъезда занятия проведём и онлайн, чтобы не выпадать из рабочего ритма.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <button type="button" class="faq-question">
+                    <span>Как ведётся и контролируется работа ученика в центре, как отслеживать прогресс?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Для организации учебного процесса используется Telegram-бот <strong>@ToDoMaster_official_bot</strong> (ссылка на канал бота: <a href="https://t.me" target="_blank" rel="noopener" style="color: #fca5a5; text-decoration: underline;">t.me/ToDoMaster</a>). По желанию он подключается ученику и родителю. В нём хранятся все работы — классные и домашние — с результатами проверки и комментариями от преподавателей, вся статистика результатов, легко отследить динамику. Бот также пришлёт напоминания, если задания не выполнены.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <button type="button" class="faq-question">
+                    <span>Сколько длится одно занятие и как происходит оплата?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Оплата идёт только за фактически проведённые занятия. Одно занятие стоит 1 200 ₽ (для 5–6 классов) или 1 500 ₽ (для 7–11 классов) и не ограничено по длительности в рамках рабочего времени центра (будни 14:00–20:00, выходные 9:00–15:00) — можно заниматься хоть 6 часов подряд.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты, адрес и запись -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-card reveal">
+                <div class="contact-left"><div class="contact-left">
+                    <span class="section-tag">Запись в «ФизМатКласс»</span>
+                    <h2>Начните обучение по персональной траектории</h2>
+                    <p>Оставьте контакты, и мы свяжемся с вами, чтобы согласовать удобное время визита в кабинет.</p>
+                    <div class="direct-contacts">
+                        <div class="contact-pill">
+                            <span class="pill-label">Адрес:</span>
+                            <span class="pill-val">г. Ростов-на-Дону, ул. Города Волос, 6</span>
+                        </div>
+                        <div class="contact-pill">
+                            <span class="pill-label">Режим работы:</span>
+                            <span class="pill-val">Будни 14:00–20:00 • Вых 9:00–15:00</span>
+                        </div>
+                        <div class="contact-pill">
+                            <span class="pill-label">Telegram преподавателя:</span>
+                            <span class="pill-val">@AleksandrPhysMathClass</span>
+                        </div>
+                        <div class="contact-pill">
+                            <span class="pill-label">Телефон:</span>
+                            <span class="pill-val">+7 951 512 14 37</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="signup-form">
+                    <input type="text" id="name" placeholder="Ваше имя (родитель или ученик)" required>
+                    <div class="input-row">
+                        <select id="grade" required>
+                            <option value="" disabled selected>Класс</option>
+                            <option value="5-6 класс (1 200 ₽)">5–6 класс (1 200 ₽)</option>
+                            <option value="7-9 класс (1 500 ₽)">7–9 класс (1 500 ₽)</option>
+                            <option value="10-11 класс (1 500 ₽)">10–11 класс (1 500 ₽)</option>
+                        </select>
+                        <select id="subject" required>
+                            <option value="" disabled selected>Предмет</option>
+                            <option value="Математика">Математика</option>
+                            <option value="Физика">Физика</option>
+                            <option value="Информатика">Информатика</option>
+                            <option value="Русский язык">Русский язык</option>
+                            <option value="Несколько предметов">Несколько предметов</option>
+                        </select>
+                    </div>
+                    <input type="text" id="phone" placeholder="Телефон или ник в Telegram" required>
+                    <label class="privacy-check">
+                        <input type="checkbox" id="consent" required checked>
+                        <span>Соглашаюсь с <a href="#privacy-modal" id="open-privacy">политикой обработки персональных данных</a></span>
+                    </label>
+                    <button type="submit" class="btn btn-primary btn-full">Записаться на занятие</button>
+                    <p class="form-status" id="form-status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="logo">
+                <span class="logo-box">ФМ</span>
+                <span class="logo-text">ФизМат<span>Класс</span></span>
+            </div>
+            <p>© 2026 Александр Вячеславович. г. Ростов-на-Дону, ул. Города Волос, 6.</p>
+            <a href="#privacy-modal" class="footer-privacy" id="footer-privacy-link">Политика конфиденциальности</a>
+        </div>
+    </footer>
+
+    <!-- Модальное окно Политики конфиденциальности (152-ФЗ) -->
+    <div class="modal-overlay" id="privacy-modal">
+        <div class="modal-box">
+            <button type="button" class="modal-close" id="close-privacy">×</button>
+            <h3>Политика конфиденциальности</h3>
+            <p>1. Настоящая Политика определяет порядок обработки и защиты персональных данных пользователей сайта центра «ФизМатКласс» (далее — Оператор) в соответствии с ФЗ № 152-ФЗ «О персональных данных».</p>
+            <p>2. Оператор обрабатывает имя, номер телефона или идентификатор мессенджера исключительно в целях обратной связи, записи на занятия и консультации по образовательным услугам.</p>
+            <p>3. Персональные данные не передаются третьим лицам и удаляются по первому требованию пользователя, направленному по контактам, указанным на сайте.</p>
+            <button type="button" class="btn btn-primary" id="accept-privacy">Понятно</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
